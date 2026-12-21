@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nishan | Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <h1>Nishan K.C.</h1>
+    <p class="tagline">Computer Engineering student who loves building things for the web</p>
+    <nav class="site-nav">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+
+    <section class="card" id="about">
+      <h2>About Me</h2>
+      <img class="photo" src="images/profile.svg" alt="Profile photo of Nishan">
+      <p>I am a third-year computer engineering student. I enjoy solving problems with code and I am learning web development this semester. In my free time I like music and football.</p>
+      <p>Visit <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a>, my favourite place to learn HTML.</p>
+    </section>
+
+    <section class="card" id="education">
+      <h2>Education</h2>
+      <table class="edu-table">
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>Institution</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bachelor (running)</td>
+            <td>Engineering College</td>
+            <td>2023 - present</td>
+          </tr>
+          <tr>
+            <td>+2 Science</td>
+            <td>Higher Secondary School</td>
+            <td>2021 - 2023</td>
+          </tr>
+          <tr>
+            <td>SEE</td>
+            <td>Secondary School</td>
+            <td>2021</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="interests">
+      <h2>Interests and Goals</h2>
+      <div class="interests-row">
+        <div class="interest-box">
+          <h3>My hobbies</h3>
+          <ul>
+            <li>Playing football</li>
+            <li>Listening to music</li>
+            <li>Reading tech blogs</li>
+            <li>Photography</li>
+          </ul>
+        </div>
+        <div class="interest-box">
+          <h3>My goals this semester</h3>
+          <ol>
+            <li>Build my own portfolio website</li>
+            <li>Learn JavaScript properly</li>
+            <li>Finish the web project on time</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+
+        <label class="field-label" for="fullname">Full name:</label>
+        <input class="field" type="text" id="fullname" name="fullname" required>
+
+        <label class="field-label" for="email">Email:</label>
+        <input class="field" type="email" id="email" name="email" required>
+
+        <label class="field-label" for="phone">Phone (10 digits):</label>
+        <input class="field" type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="other"> Other</label>
+        </fieldset>
+
+        <label class="field-label" for="program">Program:</label>
+        <select class="field" id="program" name="program">
+          <option value="">-- Select --</option>
+          <option value="computer">Computer Engineering</option>
+          <option value="software">Software Engineering</option>
+          <option value="it">Information Technology</option>
+          <option value="electronics">Electronics Engineering</option>
+        </select>
+
+        <fieldset>
+          <legend>Interests</legend>
+          <label><input type="checkbox" name="interests" value="web"> Web development</label>
+          <label><input type="checkbox" name="interests" value="ai"> AI</label>
+          <label><input type="checkbox" name="interests" value="networks"> Networks</label>
+        </fieldset>
+
+        <label class="field-label" for="message">Message:</label>
+        <textarea class="field" id="message" name="message" rows="4"></textarea>
+
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Nishan KC | <a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
