@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Be a Culé - Fan Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top button -->
+  <div class="top">
+    <button id="openButton" class="cule-button">BE A CULÉ</button>
+  </div>
+
+  <p class="hint">Hover over the crest to bring the Blaugrana colors alive | 4 Interactive Zones</p>
+
+  <!-- Logo: a grey picture with a colour picture on top -->
+  <div class="logo-box">
+    <img src="https://en.wikipedia.org/wiki/Special:FilePath/FC_Barcelona_(crest).svg" alt="Club crest (needs internet)" class="grey-logo">
+    <img src="https://en.wikipedia.org/wiki/Special:FilePath/FC_Barcelona_(crest).svg" alt="" id="colorLogo" class="color-logo">
+
+    <!-- 4 invisible hover areas -->
+    <div id="zone1" class="zone zone1"></div>
+    <div id="zone2" class="zone zone2"></div>
+    <div id="zone3" class="zone zone3"></div>
+    <div id="zone4" class="zone zone4"></div>
+  </div>
+
+  <p class="footer">Més que un club</p>
+
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <span id="closeButton" class="close">&times;</span>
+    <h2>BE A CULÉ!</h2>
+
+    <div class="tabs">
+      <button id="loginTab" class="tab active">Login</button>
+      <button id="signupTab" class="tab">Sign Up</button>
+    </div>
+
+    <form id="form">
+      <input type="text" id="nameInput" placeholder="Full Name">
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit" id="submitButton" class="join-button">LOG IN</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
