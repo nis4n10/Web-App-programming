@@ -1,5 +1,4 @@
-
-name: Deploy DOM Assignment
+name: Deploy WAP Assignment 4
 
 on:
   push:
@@ -26,10 +25,10 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload DOM Assignment
+      - name: Upload WAP Assignment 4
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './DOM assignment'
+          path: './wap-assignment4'
 
       - name: Deploy
         id: deployment
