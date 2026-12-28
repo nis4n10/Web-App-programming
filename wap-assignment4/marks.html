@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>marks Board</title>
+  </head>
+
+   <style>
+    body {
+  font-family: Aerial, sans-serif;
+  background-color: lightgrey;
+  margin: 20px;
+}
+
+h1 {
+  color: #1f3a5f;
+}
+
+input {
+  padding: 6px;
+  margin-bottom: 8px;
+}
+
+button {
+  display: block;
+  padding: 8px 12px; /*8px for top and bottom 12px for left and right*/
+  background-color: #1f3a5f;
+  color: white;
+  border: none;
+}
+
+#message {
+  color: #b00020;
+  min-height: 20px;
+}
+
+.pass {
+  color: #1b7f3a;
+}
+
+.fail {
+  color: #b00020;
+}
+
+#summary {
+  color: #1f3a5f;
+  font-weight: bold;
+}
+
+   </style>
+  <body>
+    <h1>Student Marks Board</h1>
+
+    <form id="marks-form">
+      <input type="text" id="name-input" placeholder="Student name" />
+      <input type="number" id="marks-input" placeholder="Marks(0-100)" />
+      <button type="submit">Add result</button>
+    </form>
+
+    <p id="message"></p>
+    <ul id="result-list"></ul>
+    <p id="summary">Students:0 | Passed:0</p>
+
+      <script src="marks.js"></script>
+
+  </body>
+</html>
